@@ -1,2 +1,2 @@
 Getting started
-- [Installation](#Installation)
+- [Installation](Home.md)
