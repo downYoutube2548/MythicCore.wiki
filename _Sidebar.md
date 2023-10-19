@@ -1,2 +1,2 @@
 Getting started
-- [Installation](Home.md)
+- [Installation](wiki)
