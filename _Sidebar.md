@@ -1,2 +1,2 @@
-## [Getting started](../wiki)
+## [**Getting started**](../wiki)
 - [Installation](../wiki/Installation)
