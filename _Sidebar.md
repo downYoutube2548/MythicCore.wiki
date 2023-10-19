@@ -1,2 +1,2 @@
 Getting started
-- [Installation](wiki)
+- [Installation](../wiki)
